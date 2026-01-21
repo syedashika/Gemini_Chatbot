@@ -1,0 +1,78 @@
+/* Base layout */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #4B0082, #9400D3);
+  margin: 0;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #fff;
+}
+
+/* Header */
+h2 {
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 3px #3d007a;
+}
+
+/* Chat log container */
+#chatLog {
+  background: #fff;
+  color: #333;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  width: 80%;
+  max-width: 600px;
+  height: 350px;
+  overflow-y: auto;
+  margin-bottom: 20px;
+}
+
+/* Chat messages */
+p {
+  margin: 8px 0;
+  line-height: 1.5;
+}
+
+/* Input + Button container */
+.input-container {
+  display: flex;
+  justify-content: center;
+  width: 80%;
+  max-width: 600px;
+}
+/* Input field */
+input[type="text"] {
+  width: 65%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="text"]:focus {
+  border-color: #9400D3;
+  box-shadow: 0 0 8px rgba(148, 0, 211, 0.5);
+  outline: none;
+}
+
+/* Send button */
+button {
+  padding: 12px 20px;
+  margin-left: 10px;
+  background-color: #9400D3;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #530474;
+  transform: scale(1.05);
+}
